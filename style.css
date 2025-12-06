@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body{
+  font-family: "Lato", sans-serif;
+  margin: auto 0;
+}
+.banner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    background-color:rgba(229, 84, 115, 0.1);
+    padding-left: 240px;
+    padding-right: 240px;
+    padding-top: 50px;
+}
+.banner-title{
+    color: rgba(39, 39, 39, 1);
+font-size: 80px;
+font-weight: 800;
+text-align: left;
+}
+.banner-info{
+    color: rgba(39, 39, 39, 0.6);
+font-size: 18px;
+font-weight: 400;
+
+text-align: left;
+}
+.primary-btn{
+    border-radius: 8px;
+background: rgba(229, 84, 115, 1);
+border: none;
+padding: 20px 40px;
+color: rgba(255, 255, 255, 1);
+}
+.featured-flower{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.feature-title{
+color: rgba(39, 39, 39, 1);
+font-size: 40px;
+font-weight: 800;
+text-align: center;
+}
+.flower-info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+.flower-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    border-radius: 300px 300px 0px 0px;
+width: 450px;
+height:520px;
+position: relative;
+
+}
+.pink{background: rgba(167, 33, 98, 0.15);}
+.sky{
+background: rgba(5, 151, 160, 0.15);}
+.green{
+background: rgba(71, 125, 17, 0.15);}
+.flower-card img{
+    width: 300px;
+    height: auto;
+    position:absolute
+
+}
+.flower-box{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.flower-name{
+    color: rgba(39, 39, 39, 1);
+font-family: Lato;
+font-size: 24px;
+font-weight: 700;
+text-align: center;
+text-decoration-line: underline;
+}
+.support{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 350px;
+    padding-top: 80px;
+    padding-left: 150px;
+    padding-right: 170px;
+    /* width: ; */
+    border-radius: 8px;
+background: rgba(39, 39, 39, 0.05);
+margin: 10px;
+}
+.delivery{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.info{
+    color: rgba(39, 39, 39, 0.8);
+
+font-family: Lato;
+font-size: 24px;
+font-weight: 600;
+
+text-align: center;
+}
