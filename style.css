@@ -91,21 +91,21 @@ text-decoration-line: underline;
 }
 .support{
     display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 350px;
-    padding-top: 80px;
+    justify-content:center;
+    align-items:center;
+    gap: 100px;
+    /* padding-top: 80px;
     padding-left: 150px;
-    padding-right: 170px;
-    /* width: ; */
+    padding-right: 170px; */
     border-radius: 8px;
 background: rgba(39, 39, 39, 0.05);
-margin: 10px;
+/* margin: 10px; */
+height: 320px;
 }
 .delivery{
     display: flex;
-    justify-content: center;
-    align-items: center;
+    justify-content:center;
+    align-items:center;
     flex-direction: column;
 }
 .info{
