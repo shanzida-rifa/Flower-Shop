@@ -3,7 +3,9 @@
 
 body{
   font-family: "Lato", sans-serif;
-  margin: auto 0;
+  margin: 0;
+  padding: 0;
+  width: 100%;
 }
 .banner{
     display: flex;
@@ -15,6 +17,9 @@ body{
     padding-right: 240px;
     padding-top: 50px;
 }
+.text{
+    text-align: center;
+}
 .banner-title{
     color: rgba(39, 39, 39, 1);
 font-size: 80px;
@@ -25,8 +30,6 @@ text-align: left;
     color: rgba(39, 39, 39, 0.6);
 font-size: 18px;
 font-weight: 400;
-
-text-align: left;
 }
 .primary-btn{
     border-radius: 8px;
@@ -40,6 +43,7 @@ color: rgba(255, 255, 255, 1);
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    
 }
 .feature-title{
 color: rgba(39, 39, 39, 1);
@@ -53,6 +57,7 @@ text-align: center;
     align-items: center;
     gap: 25px;
     margin-bottom: 20px;
+    
 }
 .flower-card{
     display: flex;
@@ -99,7 +104,7 @@ text-decoration-line: underline;
     padding-right: 170px; */
     border-radius: 8px;
 background: rgba(39, 39, 39, 0.05);
-/* margin: 10px; */
+margin: 100px;
 height: 320px;
 }
 .delivery{
@@ -107,13 +112,50 @@ height: 320px;
     justify-content:center;
     align-items:center;
     flex-direction: column;
+    margin:85px;
 }
 .info{
     color: rgba(39, 39, 39, 0.8);
-
 font-family: Lato;
 font-size: 24px;
 font-weight: 600;
-
 text-align: center;
+}
+.sale-container{
+    border-radius: 8px;
+background: rgba(229, 84, 115, 0.05);
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+gap: 215px;
+padding-top: 100px;
+margin-bottom: 100px;
+}
+.sale{
+    padding-left: 100px;
+}
+.sale-container img{
+    padding-right: 100px;
+    height: 420px;
+    padding-bottom: 100px;
+}
+
+
+/* Responsive area starts here */
+@media screen and (max-width:576px) {
+   
+    .banner{
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    background-color:rgba(229, 84, 115, 0.1);
+ padding-left: 240px;
+    padding-right: 240px;
+    padding:50px 10px;
+    width: 100%;
+
+}
 }
